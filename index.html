@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Tags</title>
+
+  <!-- INTERNAL CSS -->
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 20px;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      color: #222;
+      line-height: 1.7;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d35400;
+      margin-bottom: 20px;
+      font-size: 36px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    h2 {
+      color: #8e44ad;
+      border-bottom: 3px solid #f39c12;
+      padding-bottom: 5px;
+      margin-top: 30px;
+      font-size: 24px;
+    }
+
+    h5, h6 {
+      color: #16a085;
+      margin-top: 15px;
+      font-size: 18px;
+    }
+
+    p {
+      margin: 10px 0;
+      font-size: 15px;
+    }
+
+    a {
+      color: #e74c3c;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: #27ae60;
+    }
+
+    ol, ul {
+      margin: 10px 0 20px 40px;
+      font-size: 15px;
+    }
+
+    ul li, ol li {
+      margin: 6px 0;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    ul li:hover, ol li:hover {
+      transform: translateX(8px);
+      color: #2980b9;
+      cursor: pointer;
+    }
+
+    dl {
+      margin: 20px 0;
+      background: #fff3e0;
+      padding: 20px;
+      border: 2px solid #f39c12;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    dt {
+      font-weight: bold;
+      color: #c0392b;
+      margin-top: 12px;
+      font-size: 16px;
+    }
+
+    dd {
+      margin-left: 20px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+
+    dd b {
+      color: #8e44ad;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 15px;
+      background: linear-gradient(135deg, #e67e22, #d35400);
+      color: #fff;
+      border-radius: 10px;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>HTML Tags</h1>
+
+  <!-- ANCHOR TAG SECTION -->
+  <h2>&lt;a&gt; Tag</h2>
+  <p>
+    The &lt;a&gt; tag is used to create a hyperlink that connects a web page to another section 
+    on the same web page, or to another web page, or allows one to upload or download a file. 
+    The &lt;a&gt; tag has an href attribute that specifies the destination or where the 
+    user will be taken upon clicking it. A hyperlink can be a text, an image, a video, etc.
+  </p>
+
+  <h5>General Syntax of the &lt;a&gt; Tag</h5>
+  <p>&lt;a href="destination"&gt;link text&lt;/a&gt;</p>
+
+  <p>Task: Create a link that when clicked will take the user to the HTML documentation 
+  on anchor tag. Link name should be HTML Element:</p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a" target="_blank">HTML Element</a>
+
+  <!-- LIST SECTION -->
+  <h2>Lists</h2>
+  <p>
+    A list is a sequence of items in a particular order. It can be horizontal or vertical. 
+    HTML lists organise content into ordered lists, unordered lists, or definition lists 
+    to make information clear and easy to read.
+  </p>
+  <p>Types of lists in HTML: 1. Ordered List &nbsp; 2. Unordered List &nbsp; 3. Definition List</p>
+
+  <!-- Ordered List -->
+  <h5>Ordered List</h5>
+  <p>
+    In an ordered list, a sequence of items are labeled using numbers or letters like 
+    a, b, c, d or Roman numerals.
+  </p>
+  <ol>
+    <li>Item 1</li>
+    <li>Item 2</li>
+  </ol>
+
+  <p>Task: Create a list of 5 common HTML tags:</p>
+  <ol>
+    <li>&lt;a&gt; tag</li>
+    <li>&lt;form&gt; tag</li>
+    <li>&lt;table&gt; tag</li>
+    <li>&lt;div&gt; tag</li>
+    <li>&lt;img&gt; tag</li>
+  </ol>
+
+  <!-- Unordered List -->
+  <h6>Unordered List</h6>
+  <p>An unordered list uses bullets instead of numbering of items.</p>
+
+  <p>Task: Create a list of least favourite tags:</p>
+  <ul type="square">
+    <li>img</li>
+    <li>table</li>
+    <li>form</li>
+    <li>div</li>
+  </ul>
+
+  <!-- Definition List -->
+  <dl>
+    <dt>Internet Application Programming</dt>
+    <dd>
+      It is the process of designing, building, and deploying software applications 
+      that run over the internet.
+    </dd>
+  </dl>
+
+  <!-- FORMS SECTION -->
+  <h2>HTML Forms</h2>
+  <p>
+    HTML forms are used to get input from the user to the web application. 
+    This input is processed by the business logic of the web app and may be stored in a database.
+  </p>
+
+  <p>
+    Task: Create a list of all the components/parts of an HTML form using a definition list 
+    to capture the part name, its purpose, and its attributes:
+  </p>
+
+  <dl>
+    <dt>1. &lt;form&gt; - Form Container</dt>
+    <dd><b>Purpose:</b> The root wrapper element that holds all form controls. 
+    Data entered inside it is submitted together as one unit.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>action - URL where form data is sent on submission</li>
+        <li>method - HTTP method: GET or POST</li>
+        <li>enctype - Encoding type e.g. multipart/form-data for file uploads</li>
+        <li>name - Name to identify the form</li>
+        <li>novalidate - Disables browser built-in validation</li>
+      </ul>
+    </dd>
+
+    <dt>2. &lt;input&gt; - Input Field</dt>
+    <dd><b>Purpose:</b> The most versatile form control. Collects various types of data 
+    from the user depending on the type attribute.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>type - text, password, email, number, date, checkbox, radio, file, submit, reset, hidden</li>
+        <li>name - Key used when submitting the form data</li>
+        <li>value - Default or current value of the field</li>
+        <li>placeholder - Hint text shown inside the field</li>
+        <li>required - Makes the field mandatory before submission</li>
+        <li>readonly - Prevents the user from editing the value</li>
+        <li>disabled - Disables the field entirely</li>
+        <li>maxlength / minlength - Limits the number of characters allowed</li>
+        <li>min / max - Range limits for number or date inputs</li>
+        <li>id - Used to link the field to a label</li>
+      </ul>
+    </dd>
+
+    <dt>3. &lt;label&gt; - Field Label</dt>
+    <dd><b>Purpose:</b> Provides a descriptive text label for a form control. 
+    Clicking the label focuses the linked input field.</dd>
+    <dd><b>Attributes:</b>
+      <ul>
+        <li>for - Must match the id of the input it describes</li>
+      </ul>
+    </dd>
+
+    <dt>4. &lt;textarea&gt; - Multi-line Text Input</dt>
+    <dd><b>Purpose:</b>
